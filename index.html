@@ -1,14 +1,157 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nightreel</title><meta name="description" content="Nightreel: decide what to watch tonight — films and shows, your lists, all on your device.">
-<link rel="stylesheet" href="style.css"></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nightreel — Decide what to watch, tonight</title>
+<meta name="description" content="Nightreel helps you pick a film or show in under a minute. Set the vibe, swipe the cards, keep your watchlist. No account, no ads, no tracking.">
+<meta name="theme-color" content="#0a0812">
+<meta property="og:title" content="Nightreel — Decide what to watch, tonight">
+<meta property="og:description" content="Set the vibe, then swipe. We'll find one film in under a minute.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+
+</head>
 <body>
-<header><a class="brand" href="./">Nightreel</a><nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
-<main>
-<h1>Decide what to watch, tonight.</h1>
-<p class="lead">Nightreel helps you pick a film or show and keep your own lists — watchlist, watched history, custom lists. Your data stays on your device: no account, no ads, no tracking.</p>
-<div class="card">Movie and TV data by <a href="https://www.themoviedb.org/" rel="noopener noreferrer">TMDB</a>. Nightreel is free — there are no purchases and no advertisements.</div>
-<p><a href="support/">Help &amp; support</a> · <a href="privacy/">Privacy policy</a> · <a href="terms/">Terms of use</a></p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Nightreel home">Nightreel<i aria-hidden="true"></i></a>
+    <nav aria-label="Main">
+      <a href="#features" class="hide-s">Features</a>
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="overline" data-enter="1">Can't decide?</p>
+        <h1 id="hero-title" data-enter="2">Decide what to watch, <em>tonight.</em></h1>
+        <p class="lead" data-enter="3">Set the vibe, then swipe. Right to pick, left to skip. We'll find one film in under a minute.</p>
+        <div class="cta" data-enter="4">
+          <!-- App Store button: shown as "Coming soon" (not a link) until the app is live.
+               When live: replace this span with <a class="store is-live" href="https://apps.apple.com/app/idXXXXXXXX">…Download on the App Store</a>
+               and use Apple's official badge artwork. -->
+          <span class="store" role="img" aria-label="Coming soon to the App Store" aria-disabled="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.97.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.66zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+            <span><small>Coming soon to the</small><b>App Store</b></span>
+          </span>
+          <a class="textlink" href="#features">See how it works</a>
+        </div>
+        <ul class="facts" data-enter="4">
+          <li>No account needed</li>
+          <li>No ads</li>
+          <li>Your lists stay on your device</li>
+        </ul>
+      </div>
+      <div class="phones" data-enter="3">
+        <div class="phone back"><img src="assets/discover.webp" alt="The Discover screen in Nightreel with a trending film and the streaming services you use." width="640" height="1391"></div>
+        <div class="phone front"><img src="assets/tonight-deck.webp" alt="The Tonight? deck in Nightreel: a film card with an 81% vibe match, filters Cozy, Under 2h and Solo, and buttons to skip, pick or save." width="640" height="1391"></div>
+        <span class="stamp" aria-hidden="true">PICK</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE 1: TONIGHT? -->
+  <section class="band feature" id="features" aria-labelledby="f1">
+    <div class="wrap">
+      <div class="copy">
+        <p class="overline">Tonight?</p>
+        <h2 id="f1">Set the vibe, then swipe the deck.</h2>
+        <p class="sub">Tell Nightreel your mood, the time you have and who's watching. It deals a short deck of cards. Swipe right to pick, left to skip, and get one film for tonight.</p>
+        <ul class="points">
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Time you have</b><span>Under 90m, under 2h, or no limit.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5.5"/></svg></span><div><b>Solo or together</b><span>Just me, or pass the phone.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg></span><div><b>Pick for me</b><span>Can't choose between the ones you liked? Let Nightreel pick.</span></div></li>
+        </ul>
+      </div>
+      <div class="visual">
+        <div class="phone"><img src="assets/tonight-mood.webp" alt="The Tonight? setup screen in Nightreel with moods, time you have, streaming services, solo or together, and a Deal cards button." loading="lazy" width="640" height="1391"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE 2: WATCHLIST + WATCHED -->
+  <section class="band feature flip" aria-labelledby="f2">
+    <div class="wrap">
+      <div class="copy">
+        <p class="overline">Library</p>
+        <h2 id="f2">Your watchlist and everything you've watched.</h2>
+        <p class="sub">Save films and shows you want to see, and they'll wait here. Mark titles as watched to build your history and ratings.</p>
+        <ul class="points">
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></span><div><b>Watchlist</b><span>One tap on any film or show page.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b>Watched and rated</b><span>Your history, with your own star rating.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><div><b>Lists</b><span>Group titles your way, like Friday night or Date night.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M8 21h8"/></svg></span><div><b>Where to watch</b><span>Stream, rent or buy, for your region.</span></div></li>
+        </ul>
+      </div>
+      <div class="visual">
+        <div class="phone"><img src="assets/detail.webp" alt="A film page in Nightreel with Watchlist, Watched and Rate buttons and a Where to watch panel." loading="lazy" width="640" height="1391"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE 3: NEW EPISODES + COMING SOON -->
+  <section class="band feature" aria-labelledby="f3">
+    <div class="wrap">
+      <div class="copy">
+        <p class="overline">Up next</p>
+        <h2 id="f3">New episodes and what's coming soon.</h2>
+        <p class="sub">Nightreel keeps your place in every show you're watching and lists the episodes airing in the next 30 days. Discover shows what's now playing in cinemas and coming soon.</p>
+        <ul class="points">
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4l14 8-14 8z"/></svg></span><div><b>Up next</b><span>The next episode of each show, one tap to mark it watched.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Upcoming episodes</b><span>Today, tomorrow, or in a few days.</span></div></li>
+          <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1-5.4 3.1 1.3-6L3.3 9.2l6.1-.6z"/></svg></span><div><b>Coming soon</b><span>Films coming to cinemas, and shows airing today.</span></div></li>
+        </ul>
+      </div>
+      <div class="visual">
+        <div class="phone"><img src="assets/library.webp" alt="The Library screen in Nightreel with an Up next show and an Upcoming episodes list." loading="lazy" width="640" height="1391"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIVACY -->
+  <section class="privacy" aria-labelledby="p1">
+    <div class="wrap">
+      <h2 id="p1">No account. No ads. No tracking.</h2>
+      <p class="sub">Your watchlist, history and ratings are saved on your device. Nightreel uses your region to show what's streaming near you.</p>
+      <ul class="trio">
+        <li><b>No account</b><span>Open the app and start. Nothing to sign up for.</span></li>
+        <li><b>No ads</b><span>Nothing between you and the film.</span></li>
+        <li><b>No tracking</b><span>We never sell your watchlist or ratings.</span></li>
+      </ul>
+    </div>
+  </section>
 </main>
-<footer>© 2026 Next-labs. This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
-</body></html>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./">Nightreel<i aria-hidden="true"></i></a>
+      <p>Movie and TV data by <a href="https://www.themoviedb.org/" rel="noopener noreferrer">TMDB</a>. This product uses the TMDB API but is not endorsed or certified by TMDB. Streaming availability data provided by JustWatch.</p>
+      <p>© 2026 Next-labs.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="support/">Support</a>
+      <a href="privacy/">Privacy</a>
+      <a href="terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // header hairline once the page scrolls
+  const top_ = document.getElementById('top');
+  addEventListener('scroll', () => top_.classList.toggle('scrolled', scrollY > 8), { passive: true });
+</script>
+</body>
+</html>
