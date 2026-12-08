@@ -56,15 +56,12 @@ a{color:var(--accent);text-decoration:none}
 .top nav a:hover{color:var(--text);background:var(--surface)}
 
 /* buttons */
-.store{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:10px 22px 10px 18px;border-radius:var(--r-md);background:var(--surface-2);border:1px solid var(--line);color:var(--text2);cursor:not-allowed}
-.store svg{width:26px;height:26px;fill:currentColor;flex:none}
-.store span{display:flex;flex-direction:column;line-height:1.15;text-align:left}
-.store small{font-size:var(--fs-12);font-weight:500}
-.store b{font-size:var(--fs-18);font-weight:700;color:var(--text)}
-/* LIVE state, for engineering: swap aria-disabled span for <a class="store is-live" href="APP_STORE_URL"> */
-.store.is-live{background:var(--accent-strong);border-color:transparent;color:#efe7ff;cursor:pointer;transition:transform var(--dur-fast) var(--ease-out),background var(--dur-fast)}
-.store.is-live:hover{transform:translateY(-2px);background:#8b45f5}
-.store.is-live:active{transform:translateY(0) scale(.98)}
+.store{display:inline-flex;align-items:center;line-height:0;border-radius:8px;transition:transform var(--dur-fast) var(--ease-out)}
+.store img{display:block;height:52px;width:auto}
+.store:hover{transform:translateY(-2px)}
+.store:active{transform:translateY(0) scale(.98)}
+.store:focus-visible{outline:none}
+.store:focus-visible img{outline:2px solid var(--accent);outline-offset:3px;border-radius:8px}
 .textlink{color:var(--text);font-weight:600;font-size:var(--fs-16);background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;padding:12px 0;transition:background-size var(--dur-med) var(--ease-out)}
 .textlink:hover{background-size:100% 2px}
 
